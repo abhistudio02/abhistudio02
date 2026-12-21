@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Abhishek 👋
 
-<!--
-**abhistudio02/abhistudio02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+## 🛠️ Tech skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Technologies |
+| --- | --- |
+| Programming | Python, JavaScript |
+| Web development | HTML, CSS |
+| Version control | Git, GitHub |
+
+## 🌱 Open-source projects
+
+- [Prompt Scrub CLI](https://github.com/abhistudio02/prompt-scrub-cli) — a local Python tool for redacting common sensitive strings from AI prompts.
+
+I'm exploring practical developer tools and open-source collaboration. Feedback and contributions are welcome.
