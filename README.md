@@ -1,6 +1,18 @@
 # Hi, I'm Abhishek 👋
 
-Welcome to my GitHub profile.
+**Documentary creator | Visual storyteller | Developer**
+
+I bring research, storytelling, design and technology together to explore ideas through documentaries, digital content and practical open-source projects.
+
+## 🎬 Documentary & creative skills
+
+| Area | Skills |
+| --- | --- |
+| Research | Research and fact-checking |
+| Pre-production | Documentary filmmaking, scriptwriting |
+| Production | Cinematography, visual storytelling |
+| Post-production | Video editing, motion graphics |
+| AI workflows | AI-assisted content creation |
 
 ## 🛠️ Tech skills
 
